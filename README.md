@@ -1,7 +1,5 @@
 # cpp-dsa
 
-# C++ DSA
-
 A structured collection of Data Structures and Algorithms
 problems solved in C++ for placement preparation and
 competitive programming.
